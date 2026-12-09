@@ -1,0 +1,5524 @@
+[
+    {
+        "kanji": "嗚呼",
+        "lecture": "ああ",
+        "francais": [
+            "ah !",
+            "oh !",
+            "hey!"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "挨拶する",
+        "lecture": "あいさつする",
+        "francais": [
+            "saluer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "会う",
+        "lecture": "あう",
+        "francais": [
+            "rencontrer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "青",
+        "lecture": "あお",
+        "francais": [
+            "bleu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "会う・遭う",
+        "lecture": "あう",
+        "francais": [
+            "rencontrer",
+            "voir (une personne)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "青い・蒼い",
+        "lecture": "あおい",
+        "francais": [
+            "bleu",
+            "vert",
+            "inexpérimenté"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "赤",
+        "lecture": "あか",
+        "francais": [
+            "rouge (le)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "赤い",
+        "lecture": "あかい",
+        "francais": [
+            "rouge"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "明るい",
+        "lecture": "あかるい",
+        "francais": [
+            "clair"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "秋",
+        "lecture": "あき",
+        "francais": [
+            "automne"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "開く",
+        "lecture": "あく",
+        "francais": [
+            "s'ouvrir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "開ける・明ける",
+        "lecture": "あける",
+        "francais": [
+            "ouvrir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "上げる",
+        "lecture": "あげる",
+        "francais": [
+            "donner"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "朝",
+        "lecture": "あさ",
+        "francais": [
+            "matin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "朝ご飯",
+        "lecture": "あさごはん",
+        "francais": [
+            "petit-déjeuner"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "明後日",
+        "lecture": "あさって",
+        "francais": [
+            "après-demain"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "足",
+        "lecture": "あし",
+        "francais": [
+            "jambe"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "明日",
+        "lecture": "あした",
+        "francais": [
+            "demain"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "彼処",
+        "lecture": "あそこ",
+        "francais": [
+            "là-bas (loin du locuteur et de l'interlocuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "遊び",
+        "lecture": "あそび",
+        "francais": [
+            "jeu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "遊ぶ",
+        "lecture": "あそぶ",
+        "francais": [
+            "jouer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "温かい・暖かい",
+        "lecture": "あたたかい",
+        "francais": [
+            "tiède",
+            "chaud"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "頭",
+        "lecture": "あたま",
+        "francais": [
+            "tête"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "新しい",
+        "lecture": "あたらしい",
+        "francais": [
+            "nouveau"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "彼方",
+        "lecture": "あちら",
+        "francais": [
+            "ce côté-là (loin du locuteur et de l'interlocuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "暑い",
+        "lecture": "あつい",
+        "francais": [
+            "chaud (temps météo.)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "厚い",
+        "lecture": "あつい",
+        "francais": [
+            "épais",
+            "lourd"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "後",
+        "lecture": "あと",
+        "francais": [
+            "après"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "貴方",
+        "lecture": "あなた",
+        "francais": [
+            "tu",
+            "toi",
+            "ton (neutre)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "兄",
+        "lecture": "あに",
+        "francais": [
+            "grand-frère"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "姉",
+        "lecture": "あね",
+        "francais": [
+            "grande-sœur"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "彼の",
+        "lecture": "あの",
+        "francais": [
+            "ce (loin du locuteur et de l'interlocuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "浴びる",
+        "lecture": "あびる",
+        "francais": [
+            "prendre une douche",
+            "prendre un bain",
+            "se dorer au"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "危ない",
+        "lecture": "あぶない",
+        "francais": [
+            "dangereux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "甘い",
+        "lecture": "あまい",
+        "francais": [
+            "doux",
+            "délicieux",
+            "sucré"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "余り",
+        "lecture": "あまり",
+        "francais": [
+            "pas tellement (+négatif)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "雨",
+        "lecture": "あめ",
+        "francais": [
+            "pluie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "飴",
+        "lecture": "あめ",
+        "francais": [
+            "bonbon",
+            "sucrerie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "洗う",
+        "lecture": "あらう",
+        "francais": [
+            "laver"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "有る",
+        "lecture": "ある",
+        "francais": [
+            "avoir",
+            "posséder"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "在る",
+        "lecture": "ある",
+        "francais": [
+            "être",
+            "se trouver",
+            "exister"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "歩く",
+        "lecture": "あるく",
+        "francais": [
+            "marcher"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "彼",
+        "lecture": "あれ",
+        "francais": [
+            "ceci (loin du locuteur et de l'interlocuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "良い",
+        "lecture": "いい・よい",
+        "francais": [
+            "plaisant",
+            "agréable",
+            "bien"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "いえ",
+        "lecture": "いいえ,",
+        "francais": [
+            "否 non"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "言う",
+        "lecture": "いう",
+        "francais": [
+            "dire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "家",
+        "lecture": "いえ",
+        "francais": [
+            "maison"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "行く",
+        "lecture": "いく・ゆく",
+        "francais": [
+            "s aller"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "幾つ",
+        "lecture": "いくつ",
+        "francais": [
+            "combien ? (quantité)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "幾ら",
+        "lecture": "いくら",
+        "francais": [
+            "combien ? (prix)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "池",
+        "lecture": "いけ",
+        "francais": [
+            "étang"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "石",
+        "lecture": "いし",
+        "francais": [
+            "pierre",
+            "roc"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "医者",
+        "lecture": "いしゃ",
+        "francais": [
+            "docteur",
+            "médecin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "椅子",
+        "lecture": "いす",
+        "francais": [
+            "chaise"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "忙しい",
+        "lecture": "いそがしい",
+        "francais": [
+            "occupé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "痛い",
+        "lecture": "いたい",
+        "francais": [
+            "douloureux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "戴きます",
+        "lecture": "いただきます",
+        "francais": [
+            "merci pour ce repas (expression de gratitude avant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一",
+        "lecture": "いち",
+        "francais": [
+            "un"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一日",
+        "lecture": "いちにち",
+        "francais": [
+            "un jour"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一番",
+        "lecture": "いちばん",
+        "francais": [
+            "meilleur",
+            "le premier",
+            "le numéro 1"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "何時",
+        "lecture": "いつ",
+        "francais": [
+            "quand ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "五日",
+        "lecture": "いつか",
+        "francais": [
+            "cinquième jour du mois",
+            "5 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一週間",
+        "lecture": "いっしゅうかん",
+        "francais": [
+            "une semaine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一緒",
+        "lecture": "いっしょ",
+        "francais": [
+            "ensemble"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "五つ",
+        "lecture": "いつつ",
+        "francais": [
+            "cinq"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "何時も",
+        "lecture": "いつも",
+        "francais": [
+            "toujours",
+            "à chaque fois",
+            "jamais (+négatif)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "犬",
+        "lecture": "いぬ",
+        "francais": [
+            "chien"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今",
+        "lecture": "いま",
+        "francais": [
+            "maintenant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "意味",
+        "lecture": "いみ",
+        "francais": [
+            "signification",
+            "sens"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "妹",
+        "lecture": "いもうと",
+        "francais": [
+            "petite-sœur"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "嫌・否",
+        "lecture": "いや",
+        "francais": [
+            "désagréable",
+            "déplaisant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "せ",
+        "lecture": "いらっしゃいま",
+        "francais": [
+            "bienvenue (dans notre magasin",
+            "notre restaurant)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "入り口",
+        "lecture": "いりぐち",
+        "francais": [
+            "entrée"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "要る",
+        "lecture": "いる",
+        "francais": [
+            "avoir besoin",
+            "nécessiter"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "入れる",
+        "lecture": "いれる",
+        "francais": [
+            "introduire",
+            "mettre dedans",
+            "insérer",
+            "préparer (du thé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "色",
+        "lecture": "いろ",
+        "francais": [
+            "couleur"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "色々",
+        "lecture": "いろいろ",
+        "francais": [
+            "divers",
+            "variés"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "上",
+        "lecture": "うえ",
+        "francais": [
+            "dessus"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "後ろ",
+        "lecture": "うしろ",
+        "francais": [
+            "derrière"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "薄い",
+        "lecture": "うすい",
+        "francais": [
+            "mince",
+            "pâle (pour une couleur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "歌",
+        "lecture": "うた",
+        "francais": [
+            "chanson",
+            "chant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "歌う",
+        "lecture": "うたう",
+        "francais": [
+            "chanter"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "家・内",
+        "lecture": "うち",
+        "francais": [
+            "maison (sa)",
+            "chez soi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "内で",
+        "lecture": "うちで",
+        "francais": [
+            "chez soi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "生まれる",
+        "lecture": "うまれる",
+        "francais": [
+            "naître"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "海",
+        "lecture": "うみ",
+        "francais": [
+            "mer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "売る",
+        "lecture": "うる",
+        "francais": [
+            "vendre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "上着",
+        "lecture": "うわぎ",
+        "francais": [
+            "manteau",
+            "veste"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "絵",
+        "lecture": "え",
+        "francais": [
+            "image",
+            "dessin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "映画",
+        "lecture": "えいが",
+        "francais": [
+            "film"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "映画館",
+        "lecture": "えいがかん",
+        "francais": [
+            "cinéma (bâtiment)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "英語",
+        "lecture": "えいご",
+        "francais": [
+            "langue anglaise"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "駅",
+        "lecture": "えき",
+        "francais": [
+            "gare"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "円",
+        "lecture": "えん",
+        "francais": [
+            "yen"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "鉛筆",
+        "lecture": "えんぴつ",
+        "francais": [
+            "crayon"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "美味しい",
+        "lecture": "おいしい",
+        "francais": [
+            "bon",
+            "délicieux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お出でになる",
+        "lecture": "おいでになる",
+        "francais": [
+            "être",
+            "arriver (poli)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大きい",
+        "lecture": "おおきい",
+        "francais": [
+            "grand",
+            "large"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大勢",
+        "lecture": "おおぜい",
+        "francais": [
+            "foule"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お母さん",
+        "lecture": "おかあさん",
+        "francais": [
+            "mère (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お菓子",
+        "lecture": "おかし",
+        "francais": [
+            "gâteau",
+            "confiserie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お金",
+        "lecture": "おかね",
+        "francais": [
+            "argent",
+            "monnaie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "起きる",
+        "lecture": "おきる",
+        "francais": [
+            "se réveiller",
+            "se lever"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "置く",
+        "lecture": "おく",
+        "francais": [
+            "poser"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "奥さん",
+        "lecture": "おくさん",
+        "francais": [
+            "épouse (d'un autre)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "送る",
+        "lecture": "おくる",
+        "francais": [
+            "envoyer",
+            "expédier",
+            "accompagner une personne"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お元気で",
+        "lecture": "おげんきで",
+        "francais": [
+            "portez-vous bien",
+            "prends soin de toi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お爺さん",
+        "lecture": "おじいさん",
+        "francais": [
+            "grand-père (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "教える",
+        "lecture": "おしえる",
+        "francais": [
+            "enseigner",
+            "instruire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "伯父さん・叔父さん",
+        "lecture": "おじさん",
+        "francais": [
+            "oncle (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "押す",
+        "lecture": "おす",
+        "francais": [
+            "pousser",
+            "presser"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "遅い",
+        "lecture": "おそい",
+        "francais": [
+            "lent"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お茶",
+        "lecture": "おちゃ",
+        "francais": [
+            "thé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お手洗い",
+        "lecture": "おてあらい",
+        "francais": [
+            "toilettes"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お父さん",
+        "lecture": "おとうさん",
+        "francais": [
+            "père (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "弟",
+        "lecture": "おとうと",
+        "francais": [
+            "petit-frère"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "男",
+        "lecture": "おとこ",
+        "francais": [
+            "homme"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "男の子",
+        "lecture": "おとこのこ",
+        "francais": [
+            "garçon"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大人",
+        "lecture": "おとな",
+        "francais": [
+            "adulte",
+            "grande personne"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お腹",
+        "lecture": "おなか",
+        "francais": [
+            "ventre",
+            "estomac"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "同じ",
+        "lecture": "おなじ",
+        "francais": [
+            "identique",
+            "égal"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お兄さん",
+        "lecture": "おにいさん",
+        "francais": [
+            "grand-frère (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お姉さん",
+        "lecture": "おねえさん",
+        "francais": [
+            "grande-soeur (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お願いします",
+        "lecture": "おねがいします",
+        "francais": [
+            "s'il vous plaît"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "伯母・叔母",
+        "lecture": "おば",
+        "francais": [
+            "tante"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お婆さん",
+        "lecture": "おばあさん",
+        "francais": [
+            "grand-mère (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "伯母さん・叔母さん",
+        "lecture": "おばさん",
+        "francais": [
+            "tante (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お弁当",
+        "lecture": "おべんとう",
+        "francais": [
+            "bentô",
+            "panier-repas japonais"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "覚える",
+        "lecture": "おぼえる",
+        "francais": [
+            "se souvenir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お巡りさん",
+        "lecture": "おまわりさん",
+        "francais": [
+            "policier (désigné de manière amicale)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "重い",
+        "lecture": "おもい",
+        "francais": [
+            "lourd",
+            "massif"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "面白い",
+        "lecture": "おもしろい",
+        "francais": [
+            "intéressant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "お休みなさい",
+        "lecture": "おやすみなさい",
+        "francais": [
+            "bonne nuit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "泳ぐ",
+        "lecture": "およぐ",
+        "francais": [
+            "nager"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "降りる",
+        "lecture": "おりる",
+        "francais": [
+            "descendre (d'une montagne",
+            "un bus...)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "終わる",
+        "lecture": "おわる",
+        "francais": [
+            "finir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "音楽",
+        "lecture": "おんがく",
+        "francais": [
+            "musique",
+            "mouvement (musique)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "女",
+        "lecture": "おんな",
+        "francais": [
+            "femme"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "女の子",
+        "lecture": "おんなのこ",
+        "francais": [
+            "fille"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "回",
+        "lecture": "かい",
+        "francais": [
+            "compteur pour le nombre de fois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "階",
+        "lecture": "かい",
+        "francais": [
+            "compteur pour les étages"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "外国",
+        "lecture": "がいこく",
+        "francais": [
+            "pays étranger"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "外国人",
+        "lecture": "がいこくじん",
+        "francais": [
+            "étranger"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "会社",
+        "lecture": "かいしゃ",
+        "francais": [
+            "entreprise"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "階段",
+        "lecture": "かいだん",
+        "francais": [
+            "escaliers"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "買い物",
+        "lecture": "かいもの",
+        "francais": [
+            "achats",
+            "courses"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "買う",
+        "lecture": "かう",
+        "francais": [
+            "acheter"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "返す",
+        "lecture": "かえす",
+        "francais": [
+            "retourner",
+            "renvoyer quelque chose"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "顔",
+        "lecture": "かお",
+        "francais": [
+            "visage"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "掛かる",
+        "lecture": "かかる",
+        "francais": [
+            "prendre (du temps",
+            "de l'argent)",
+            "être accroché",
+            "être"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "鍵",
+        "lecture": "かぎ",
+        "francais": [
+            "clé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "書く",
+        "lecture": "かく",
+        "francais": [
+            "écrire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "学生",
+        "lecture": "がくせい",
+        "francais": [
+            "étudiant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "ヶ月・箇月",
+        "lecture": "かげつ",
+        "francais": [
+            "compteur pour le nombre de mois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "掛ける",
+        "lecture": "かける",
+        "francais": [
+            "accrocher",
+            "porter (des lunettes...)",
+            "appeler (au"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "傘",
+        "lecture": "かさ",
+        "francais": [
+            "parapluie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "貸す",
+        "lecture": "かす",
+        "francais": [
+            "prêter"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "風邪",
+        "lecture": "かぜ",
+        "francais": [
+            "rhume"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "風",
+        "lecture": "かぜ",
+        "francais": [
+            "vent"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "家族",
+        "lecture": "かぞく",
+        "francais": [
+            "famille"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "方",
+        "lecture": "かた",
+        "francais": [
+            "personne (poli)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "片仮名",
+        "lecture": "かたかな",
+        "francais": [
+            "katakana (un des syllabaires japonais)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "月",
+        "lecture": "がつ",
+        "francais": [
+            "mois de l'année"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "学校",
+        "lecture": "がっこう",
+        "francais": [
+            "école"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "家庭",
+        "lecture": "かてい",
+        "francais": [
+            "famille (sa)",
+            "maison (sa)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "角",
+        "lecture": "かど",
+        "francais": [
+            "coin (d'une rue",
+            "d'un trottoir…)",
+            "rebord",
+            "bord"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "家内",
+        "lecture": "かない",
+        "francais": [
+            "épouse (la nôtre)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "金",
+        "lecture": "かね",
+        "francais": [
+            "argent",
+            "monnaie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "鞄",
+        "lecture": "かばん",
+        "francais": [
+            "sac",
+            "cartable"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "花瓶",
+        "lecture": "かびん",
+        "francais": [
+            "vase"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "被る",
+        "lecture": "かぶる",
+        "francais": [
+            "porter quelque chose sur la tête",
+            "être recouvert"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "紙",
+        "lecture": "かみ",
+        "francais": [
+            "papier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "火曜日",
+        "lecture": "かようび",
+        "francais": [
+            "mardi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "辛い",
+        "lecture": "からい",
+        "francais": [
+            "épicé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "借りる",
+        "lecture": "かりる",
+        "francais": [
+            "emprunter",
+            "louer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "軽い",
+        "lecture": "かるい",
+        "francais": [
+            "léger",
+            "mineur",
+            "peu sérieux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "川・河",
+        "lecture": "かわ",
+        "francais": [
+            "rivière",
+            "cours d'eau"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "可愛い",
+        "lecture": "かわいい",
+        "francais": [
+            "adorable",
+            "mignon"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "漢字",
+        "lecture": "かんじ",
+        "francais": [
+            "caractères chinois",
+            "kanji"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "木",
+        "lecture": "き",
+        "francais": [
+            "arbre",
+            "bois (la matière)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "黄色",
+        "lecture": "きいろ",
+        "francais": [
+            "jaune"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "黄色い",
+        "lecture": "きいろい",
+        "francais": [
+            "jaune"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "消える",
+        "lecture": "きえる",
+        "francais": [
+            "disparaître",
+            "s'éteindre",
+            "s'effacer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "聞く",
+        "lecture": "きく",
+        "francais": [
+            "écouter",
+            "entendre",
+            "demander"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "北",
+        "lecture": "きた",
+        "francais": [
+            "nord"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "汚い",
+        "lecture": "きたない",
+        "francais": [
+            "sale"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "喫茶",
+        "lecture": "きっさ",
+        "francais": [
+            "salon de thé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "喫茶店",
+        "lecture": "きっさてん",
+        "francais": [
+            "salon de thé",
+            "café (lieux)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "切手",
+        "lecture": "きって",
+        "francais": [
+            "timbre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "切符",
+        "lecture": "きっぷ",
+        "francais": [
+            "ticket",
+            "billet"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "昨日",
+        "lecture": "きのう",
+        "francais": [
+            "hier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "九",
+        "lecture": "きゅう・く",
+        "francais": [
+            "neuf"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "牛肉",
+        "lecture": "ぎゅうにく",
+        "francais": [
+            "viande de boeuf"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "牛乳",
+        "lecture": "ぎゅうにゅう",
+        "francais": [
+            "lait de vache"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "教室",
+        "lecture": "きょうしつ",
+        "francais": [
+            "salle de classe"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "兄弟",
+        "lecture": "きょうだい",
+        "francais": [
+            "frères et soeurs (d'une même famille)",
+            "frères"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "去年",
+        "lecture": "きょねん",
+        "francais": [
+            "année dernière"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "嫌い",
+        "lecture": "きらい",
+        "francais": [
+            "détesté"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "切る",
+        "lecture": "きる",
+        "francais": [
+            "couper"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "着る",
+        "lecture": "きる",
+        "francais": [
+            "enfiler un vêtement sur les épaules",
+            "s'habiller"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "奇麗・綺麗",
+        "lecture": "きれい",
+        "francais": [
+            "beau",
+            "propre",
+            "joli",
+            "clair"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "銀行",
+        "lecture": "ぎんこう",
+        "francais": [
+            "banque"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "金曜日",
+        "lecture": "きんようび",
+        "francais": [
+            "vendredi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "薬",
+        "lecture": "くすり",
+        "francais": [
+            "médicament"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "果物",
+        "lecture": "くだもの",
+        "francais": [
+            "fruit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "口",
+        "lecture": "くち",
+        "francais": [
+            "bouche",
+            "ouverture"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "靴",
+        "lecture": "くつ",
+        "francais": [
+            "chaussures"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "靴下",
+        "lecture": "くつした",
+        "francais": [
+            "chaussettes"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "国",
+        "lecture": "くに",
+        "francais": [
+            "pays",
+            "région",
+            "province"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "曇り",
+        "lecture": "くもり",
+        "francais": [
+            "nuageux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "暗い",
+        "lecture": "くらい",
+        "francais": [
+            "sombre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "来る",
+        "lecture": "くる",
+        "francais": [
+            "s arriver",
+            "venir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "車",
+        "lecture": "くるま",
+        "francais": [
+            "voiture",
+            "automobile"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "黒",
+        "lecture": "くろ",
+        "francais": [
+            "noir (le)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "黒い",
+        "lecture": "くろい",
+        "francais": [
+            "noir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今朝",
+        "lecture": "けさ",
+        "francais": [
+            "ce matin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "消す",
+        "lecture": "けす",
+        "francais": [
+            "éteindre (un appareil",
+            "un feu)",
+            "effacer",
+            "supprimer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "結構",
+        "lecture": "けっこう",
+        "francais": [
+            "bien",
+            "merveilleux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "結構です",
+        "lecture": "けっこうです",
+        "francais": [
+            "c'est OK",
+            "raisonnable",
+            "ça me convient"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "結婚",
+        "lecture": "けっこん",
+        "francais": [
+            "mariage"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "結婚する",
+        "lecture": "けっこんする",
+        "francais": [
+            "se marier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "月曜日",
+        "lecture": "げつようび",
+        "francais": [
+            "lundi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "玄関",
+        "lecture": "げんかん",
+        "francais": [
+            "hall d'entrée",
+            "vestibule"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "元気",
+        "lecture": "げんき",
+        "francais": [
+            "énergique",
+            "en bonne santé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "五",
+        "lecture": "ご",
+        "francais": [
+            "cinq"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "御",
+        "lecture": "ご・お",
+        "francais": [
+            "préfixe honorifique"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "公園",
+        "lecture": "こうえん",
+        "francais": [
+            "parc public",
+            "jardin public"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "紅茶",
+        "lecture": "こうちゃ",
+        "francais": [
+            "thé noir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "交番",
+        "lecture": "こうばん",
+        "francais": [
+            "petit poste de police"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "声",
+        "lecture": "こえ",
+        "francais": [
+            "voix"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "此所",
+        "lecture": "ここ",
+        "francais": [
+            "ici (proche du locuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "午後",
+        "lecture": "ごご",
+        "francais": [
+            "après-midi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "九日",
+        "lecture": "ここのか",
+        "francais": [
+            "neuvième jour du mois",
+            "9 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "九つ",
+        "lecture": "ここのつ",
+        "francais": [
+            "neuf"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "ご主人",
+        "lecture": "ごしゅじん",
+        "francais": [
+            "mari (de quelqu'un) (polie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "午前",
+        "lecture": "ごぜん",
+        "francais": [
+            "matin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "答える",
+        "lecture": "こたえる",
+        "francais": [
+            "répondre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "此方",
+        "lecture": "こちら",
+        "francais": [
+            "ce côté-ci (proche du locuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今年",
+        "lecture": "ことし",
+        "francais": [
+            "cette année"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "言葉",
+        "lecture": "ことば",
+        "francais": [
+            "mot",
+            "langage",
+            "phrase",
+            "parole"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "子供",
+        "lecture": "こども",
+        "francais": [
+            "enfant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "此の",
+        "lecture": "この",
+        "francais": [
+            "ce (proche du locuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "ご飯",
+        "lecture": "ごはん",
+        "francais": [
+            "riz cuit",
+            "repas"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "困る",
+        "lecture": "こまる",
+        "francais": [
+            "être gêné",
+            "être embarrassé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "ご免下さい",
+        "lecture": "ごめんください",
+        "francais": [
+            "puis-je rentrer ? (dans la maison de quelqu'un"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "ご免なさい",
+        "lecture": "ごめんなさい",
+        "francais": [
+            "désolé",
+            "excusez moi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "惟",
+        "lecture": "これ",
+        "francais": [
+            "ceci (proche du locuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今月",
+        "lecture": "こんげつ",
+        "francais": [
+            "ce mois-ci"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今週",
+        "lecture": "こんしゅう",
+        "francais": [
+            "cette semaine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今日は",
+        "lecture": "こんにちは",
+        "francais": [
+            "bonjour (l'après-midi)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今晩",
+        "lecture": "こんばん",
+        "francais": [
+            "ce soir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "今晩は",
+        "lecture": "こんばんは",
+        "francais": [
+            "bonsoir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "歳",
+        "lecture": "さい",
+        "francais": [
+            "ans (pour l'âge)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "魚",
+        "lecture": "さかな・うお",
+        "francais": [
+            "poisson"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "先",
+        "lecture": "さき",
+        "francais": [
+            "précédent",
+            "antérieur"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "咲く",
+        "lecture": "さく",
+        "francais": [
+            "fleurir",
+            "éclore"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "作文",
+        "lecture": "さくぶん",
+        "francais": [
+            "composition",
+            "essai (écrit)",
+            "rédaction"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "酒",
+        "lecture": "さけ",
+        "francais": [
+            "alcool",
+            "sake"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "差す",
+        "lecture": "さす",
+        "francais": [
+            "ouvrir (un parapluie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "冊",
+        "lecture": "さつ",
+        "francais": [
+            "compteur pour les livres"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "雑誌",
+        "lecture": "ざっし",
+        "francais": [
+            "revue",
+            "magazine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "砂糖",
+        "lecture": "さとう",
+        "francais": [
+            "sucre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "寒い",
+        "lecture": "さむい",
+        "francais": [
+            "froid (temps météo.)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "左様なら",
+        "lecture": "さようなら",
+        "francais": [
+            "au revoir",
+            "adieu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "皿",
+        "lecture": "さら",
+        "francais": [
+            "assiette"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "再来年",
+        "lecture": "さらいねん",
+        "francais": [
+            "dans deux ans"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "三",
+        "lecture": "さん",
+        "francais": [
+            "trois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "散歩",
+        "lecture": "さんぽ",
+        "francais": [
+            "promenade",
+            "balade"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "散歩する",
+        "lecture": "さんぽする",
+        "francais": [
+            "se promener"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "四",
+        "lecture": "し",
+        "francais": [
+            "quatre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "時",
+        "lecture": "じ",
+        "francais": [
+            "heure (comme dans : 6h du matin",
+            "18h…)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "塩",
+        "lecture": "しお",
+        "francais": [
+            "sel"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "併し",
+        "lecture": "しかし",
+        "francais": [
+            "mais",
+            "cependant",
+            "pourtant",
+            "toutefois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "時間",
+        "lecture": "じかん",
+        "francais": [
+            "heure",
+            "temps"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "仕事",
+        "lecture": "しごと",
+        "francais": [
+            "travail",
+            "emploi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "辞書",
+        "lecture": "じしょ",
+        "francais": [
+            "dictionnaire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "静か",
+        "lecture": "しずか",
+        "francais": [
+            "calme"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "下",
+        "lecture": "した",
+        "francais": [
+            "dessous"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "質問",
+        "lecture": "しつもん",
+        "francais": [
+            "question",
+            "demande de renseignement"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "質問する",
+        "lecture": "しつもんする",
+        "francais": [
+            "poser une question"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "失礼します",
+        "lecture": "しつれいします",
+        "francais": [
+            "excusez-moi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "自転車",
+        "lecture": "じてんしゃ",
+        "francais": [
+            "vélo"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "自動車",
+        "lecture": "じどうしゃ",
+        "francais": [
+            "véhicule"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "死ぬ",
+        "lecture": "しぬ",
+        "francais": [
+            "mourir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "字引",
+        "lecture": "じびき",
+        "francais": [
+            "dictionnaire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "自分",
+        "lecture": "じぶん",
+        "francais": [
+            "soi-même",
+            "elle-même",
+            "lui-même"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "閉まる",
+        "lecture": "しまる",
+        "francais": [
+            "se fermer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "締める",
+        "lecture": "しめる",
+        "francais": [
+            "attacher"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "閉める",
+        "lecture": "しめる",
+        "francais": [
+            "fermer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "写真",
+        "lecture": "しゃしん",
+        "francais": [
+            "photographie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "写真を撮る",
+        "lecture": "しゃしんをとる",
+        "francais": [
+            "prendre une photo"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "中",
+        "lecture": "じゅう",
+        "francais": [
+            "à travers",
+            "partout dans",
+            "partout en"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "十",
+        "lecture": "じゅう・とお",
+        "francais": [
+            "dix"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "週間",
+        "lecture": "しゅうかん",
+        "francais": [
+            "semaine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "授業",
+        "lecture": "じゅぎょう",
+        "francais": [
+            "cours",
+            "classe"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "宿題",
+        "lecture": "しゅくだい",
+        "francais": [
+            "devoir à la maison"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "上手",
+        "lecture": "じょうず",
+        "francais": [
+            "doué",
+            "bon"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "丈夫",
+        "lecture": "じょうぶ",
+        "francais": [
+            "bonne santé",
+            "forme"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "醤油",
+        "lecture": "しょうゆ",
+        "francais": [
+            "sauce soja"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "食堂",
+        "lecture": "しょくどう",
+        "francais": [
+            "salle à manger"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "知る",
+        "lecture": "しる",
+        "francais": [
+            "connaître",
+            "savoir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "白い",
+        "lecture": "しろい",
+        "francais": [
+            "blanc"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "新聞",
+        "lecture": "しんぶん",
+        "francais": [
+            "journal (papier)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "水曜日",
+        "lecture": "すいようび",
+        "francais": [
+            "mercredi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "吸う",
+        "lecture": "すう",
+        "francais": [
+            "fumer",
+            "respirer",
+            "inhaler"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "好き",
+        "lecture": "すき",
+        "francais": [
+            "beaucoup aimé",
+            "adoré"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "直ぐに",
+        "lecture": "すぐに",
+        "francais": [
+            "immédiatement"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "少し",
+        "lecture": "すこし",
+        "francais": [
+            "un peu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "涼しい",
+        "lecture": "すずしい",
+        "francais": [
+            "frais"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "済みません",
+        "lecture": "すみません",
+        "francais": [
+            "désolé",
+            "excusez moi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "住む",
+        "lecture": "すむ",
+        "francais": [
+            "habiter"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "為る",
+        "lecture": "する",
+        "francais": [
+            "faire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "座る",
+        "lecture": "すわる",
+        "francais": [
+            "s'asseoir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "背",
+        "lecture": "せい",
+        "francais": [
+            "taille (hauteur d'une personne)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "生徒",
+        "lecture": "せいと",
+        "francais": [
+            "élève"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "石鹸",
+        "lecture": "せっけん",
+        "francais": [
+            "savon"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "背広",
+        "lecture": "せびろ",
+        "francais": [
+            "costume d'affaire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "狭い",
+        "lecture": "せまい",
+        "francais": [
+            "étroit",
+            "exigu",
+            "petit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "千",
+        "lecture": "せん",
+        "francais": [
+            "mille"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "先月",
+        "lecture": "せんげつ",
+        "francais": [
+            "mois dernier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "先週",
+        "lecture": "せんしゅう",
+        "francais": [
+            "semaine dernière"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "先生",
+        "lecture": "せんせい",
+        "francais": [
+            "professeur",
+            "enseignant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "洗濯",
+        "lecture": "せんたく",
+        "francais": [
+            "lessive"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "洗濯する",
+        "lecture": "せんたくする",
+        "francais": [
+            "faire la lessive"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "全部",
+        "lecture": "ぜんぶ",
+        "francais": [
+            "totalement",
+            "en entier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "掃除する",
+        "lecture": "そうじする",
+        "francais": [
+            "faire le ménage"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "然うして",
+        "lecture": "そうして",
+        "francais": [
+            "et ensuite",
+            "et après"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "其処",
+        "lecture": "そこ",
+        "francais": [
+            "là (proche de l'interlocuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "外",
+        "lecture": "そと",
+        "francais": [
+            "dehors",
+            "extérieur",
+            "à l'air libre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "其の",
+        "lecture": "その",
+        "francais": [
+            "ce (proche de l'interlocuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "その他",
+        "lecture": "そのほか",
+        "francais": [
+            "divers"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "側",
+        "lecture": "そば",
+        "francais": [
+            "proche de",
+            "à côté de"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "空",
+        "lecture": "そら",
+        "francais": [
+            "ciel"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "其れ",
+        "lecture": "それ",
+        "francais": [
+            "ceci (proche de l'interlocuteur)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "其れから",
+        "lecture": "それから",
+        "francais": [
+            "ensuite",
+            "après",
+            "depuis lors"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "其れでは",
+        "lecture": "それでわ",
+        "francais": [
+            "dans ce cas",
+            "alors",
+            "donc"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "台",
+        "lecture": "だい",
+        "francais": [
+            "support",
+            "socle",
+            "table"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大学",
+        "lecture": "だいがく",
+        "francais": [
+            "université"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大使館",
+        "lecture": "たいしかん",
+        "francais": [
+            "ambassade"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大丈夫",
+        "lecture": "だいじょうぶ",
+        "francais": [
+            "qui va bien",
+            "sans problème"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大好き",
+        "lecture": "だいすき",
+        "francais": [
+            "adorable",
+            "adoré"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大切",
+        "lecture": "たいせつ",
+        "francais": [
+            "important"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大抵",
+        "lecture": "たいてい",
+        "francais": [
+            "d'habitude",
+            "en général"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "台所",
+        "lecture": "だいどころ",
+        "francais": [
+            "cuisine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "大変",
+        "lecture": "たいへん",
+        "francais": [
+            "sérieux",
+            "grave",
+            "important",
+            "immense",
+            "énorme"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "高い",
+        "lecture": "たかい",
+        "francais": [
+            "haut",
+            "cher"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "沢山",
+        "lecture": "たくさん",
+        "francais": [
+            "beaucoup"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "丈",
+        "lecture": "だけ",
+        "francais": [
+            "juste",
+            "seulement"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "出す",
+        "lecture": "だす",
+        "francais": [
+            "sortir",
+            "partir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "達",
+        "lecture": "たち",
+        "francais": [
+            "marque du pluriel",
+            "suffixe pour le pluriel"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "立つ",
+        "lecture": "たつ",
+        "francais": [
+            "se lever",
+            "être érigé",
+            "être levé",
+            "tenir debout"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "発つ",
+        "lecture": "たつ",
+        "francais": [
+            "partir (en train",
+            "en avion…)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "建物",
+        "lecture": "たてもの",
+        "francais": [
+            "bâtiment"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "楽しい",
+        "lecture": "たのしい",
+        "francais": [
+            "plaisant",
+            "amusant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "頼む",
+        "lecture": "たのむ",
+        "francais": [
+            "demander"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "煙草",
+        "lecture": "たばこ",
+        "francais": [
+            "cigarette",
+            "tabac"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "多分",
+        "lecture": "たぶん",
+        "francais": [
+            "peut-être"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "食べ物",
+        "lecture": "たべもの",
+        "francais": [
+            "nourriture"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "食べる",
+        "lecture": "たべる",
+        "francais": [
+            "manger"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "卵",
+        "lecture": "たまご",
+        "francais": [
+            "oeuf"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "誰",
+        "lecture": "だれ",
+        "francais": [
+            "qui ?",
+            "quelqu'un"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "誰か",
+        "lecture": "だれか",
+        "francais": [
+            "quelqu'un"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "誕生日",
+        "lecture": "たんじょうび",
+        "francais": [
+            "anniversaire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "段々",
+        "lecture": "だんだん",
+        "francais": [
+            "progressivement",
+            "petit à petit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "小さい",
+        "lecture": "ちいさい",
+        "francais": [
+            "petit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "近い",
+        "lecture": "ちかい",
+        "francais": [
+            "proche (en distance)",
+            "près"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "違う",
+        "lecture": "ちがう",
+        "francais": [
+            "être différent"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "近く",
+        "lecture": "ちかく",
+        "francais": [
+            "voisinage",
+            "environ"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "地下鉄",
+        "lecture": "ちかてつ",
+        "francais": [
+            "métro"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "地図",
+        "lecture": "ちず",
+        "francais": [
+            "carte",
+            "plan"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "父",
+        "lecture": "ちち",
+        "francais": [
+            "père"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "茶色",
+        "lecture": "ちゃいろ",
+        "francais": [
+            "marron clair"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "茶碗",
+        "lecture": "ちゃわん",
+        "francais": [
+            "bol à riz",
+            "tasse à thé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "丁度",
+        "lecture": "ちょうど",
+        "francais": [
+            "juste",
+            "exact"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一寸",
+        "lecture": "ちょっと",
+        "francais": [
+            "juste une minute",
+            "un petit peu",
+            "un instant",
+            "un"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "使う",
+        "lecture": "つかう",
+        "francais": [
+            "utiliser",
+            "employer",
+            "dépenser (de l'argent",
+            "du temps)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "疲れる",
+        "lecture": "つかれる",
+        "francais": [
+            "être fatigué"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "次",
+        "lecture": "つぎ",
+        "francais": [
+            "suivant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "月明かり",
+        "lecture": "つきあかり",
+        "francais": [
+            "clair de lune"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "着く",
+        "lecture": "つく",
+        "francais": [
+            "arriver",
+            "atteindre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "机",
+        "lecture": "つくえ",
+        "francais": [
+            "bureau (meuble)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "作る・創る・造る",
+        "lecture": "つくる",
+        "francais": [
+            "faire",
+            "créer",
+            "réaliser",
+            "construire",
+            "fabriquer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "点ける",
+        "lecture": "つける",
+        "francais": [
+            "allumer (la lumière",
+            "une cigarette…)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "努める",
+        "lecture": "つとめる",
+        "francais": [
+            "faire des efforts",
+            "s'appliquer",
+            "travailler"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "詰まらない",
+        "lecture": "つまらない",
+        "francais": [
+            "ennuyeux",
+            "peu intéressant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "冷たい",
+        "lecture": "つめたい",
+        "francais": [
+            "glacé (au toucher)",
+            "froid"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "強い",
+        "lecture": "つよい",
+        "francais": [
+            "fort",
+            "puissant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "手",
+        "lecture": "て",
+        "francais": [
+            "main"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "出かける",
+        "lecture": "でかける",
+        "francais": [
+            "sortir",
+            "partir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "手紙",
+        "lecture": "てがみ",
+        "francais": [
+            "lettre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "出来る",
+        "lecture": "できる",
+        "francais": [
+            "être capable de faire",
+            "être fait"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "出口",
+        "lecture": "でぐち",
+        "francais": [
+            "sortie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "出る",
+        "lecture": "でる",
+        "francais": [
+            "quitter",
+            "sortir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "店",
+        "lecture": "てん",
+        "francais": [
+            "boutique de",
+            "magasin de"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "天気",
+        "lecture": "てんき",
+        "francais": [
+            "météo",
+            "temps"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "電気",
+        "lecture": "でんき",
+        "francais": [
+            "électricité",
+            "lumière électrique"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "電気を点ける",
+        "lecture": "でんきをつける",
+        "francais": [
+            "allumer la lumière"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "電車",
+        "lecture": "でんしゃ",
+        "francais": [
+            "train"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "電話",
+        "lecture": "でんわ",
+        "francais": [
+            "téléphone"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "戸",
+        "lecture": "と",
+        "francais": [
+            "porte coulissante"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "度",
+        "lecture": "ど",
+        "francais": [
+            "degré (angle",
+            "température...)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "如何",
+        "lecture": "どう",
+        "francais": [
+            "comment ?",
+            "de quelle manière ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "如何して",
+        "lecture": "どうして",
+        "francais": [
+            "pourquoi ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "どうぞ宜しく",
+        "lecture": "どうぞよろしく",
+        "francais": [
+            "enchanté",
+            "je compte sur vous"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "動物",
+        "lecture": "どうぶつ",
+        "francais": [
+            "animal"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "遠い",
+        "lecture": "とおい",
+        "francais": [
+            "long",
+            "distant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "十日",
+        "lecture": "とおか",
+        "francais": [
+            "dixième jour du mois",
+            "10 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "時々",
+        "lecture": "ときどき",
+        "francais": [
+            "de temps en temps",
+            "parfois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "時計",
+        "lecture": "とけい",
+        "francais": [
+            "montre",
+            "horloge",
+            "réveil"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "何所",
+        "lecture": "どこ",
+        "francais": [
+            "où ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "所",
+        "lecture": "ところ",
+        "francais": [
+            "endroit",
+            "lieu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "図書館",
+        "lecture": "としょかん",
+        "francais": [
+            "bibliothèque (bâtiment)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "何方",
+        "lecture": "どちら",
+        "francais": [
+            "quel côté ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "迚も",
+        "lecture": "とても",
+        "francais": [
+            "beaucoup",
+            "extrêmement"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "隣",
+        "lecture": "となり",
+        "francais": [
+            "proche",
+            "voisin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "何の",
+        "lecture": "どの",
+        "francais": [
+            "quel ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "飛ぶ・跳ぶ",
+        "lecture": "とぶ",
+        "francais": [
+            "voler",
+            "s'envoler",
+            "bondir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "友達",
+        "lecture": "ともだち",
+        "francais": [
+            "ami",
+            "compagnon"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "土曜日",
+        "lecture": "どようび",
+        "francais": [
+            "samedi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "鳥",
+        "lecture": "とり",
+        "francais": [
+            "oiseau"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "鶏肉",
+        "lecture": "とりにく",
+        "francais": [
+            "poulet"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "取る",
+        "lecture": "とる",
+        "francais": [
+            "prendre",
+            "emporter"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "撮る",
+        "lecture": "とる",
+        "francais": [
+            "prendre (une photographie)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "何れ",
+        "lecture": "どれ",
+        "francais": [
+            "lequel ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "無い",
+        "lecture": "ない",
+        "francais": [
+            "qui n'existe pas",
+            "qui n'est pas là",
+            "qui n'est pas"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "長い",
+        "lecture": "ながい",
+        "francais": [
+            "long"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "鳴く",
+        "lecture": "なく",
+        "francais": [
+            "chanter (oiseau)",
+            "aboyer",
+            "miauler",
+            "grogner"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "夏",
+        "lecture": "なつ",
+        "francais": [
+            "été"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "夏休み",
+        "lecture": "なつやすみ",
+        "francais": [
+            "vacances d'été"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "等",
+        "lecture": "など",
+        "francais": [
+            "etc",
+            "et cetera"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "七",
+        "lecture": "なな",
+        "francais": [
+            "sept"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "七つ",
+        "lecture": "ななつ",
+        "francais": [
+            "sept"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "七日",
+        "lecture": "なのか",
+        "francais": [
+            "septième jour du mois",
+            "7 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "名前",
+        "lecture": "なまえ",
+        "francais": [
+            "nom"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "習う",
+        "lecture": "ならう",
+        "francais": [
+            "étudier",
+            "apprendre (de quelqu'un)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "並ぶ",
+        "lecture": "ならぶ",
+        "francais": [
+            "se mettre en rangs",
+            "faire la queue",
+            "rivaliser",
+            "égaler"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "並べる",
+        "lecture": "ならべる",
+        "francais": [
+            "aligner"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "成る",
+        "lecture": "なる",
+        "francais": [
+            "devenir",
+            "se changer en",
+            "être composé de",
+            "être"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "何",
+        "lecture": "なん",
+        "francais": [
+            "combien (+ compteur) ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "二",
+        "lecture": "に",
+        "francais": [
+            "deux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "賑やか",
+        "lecture": "にぎやか",
+        "francais": [
+            "animé (en parlant d'une ville",
+            "d'une rue…)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "肉",
+        "lecture": "にく",
+        "francais": [
+            "viande"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "西",
+        "lecture": "にし",
+        "francais": [
+            "ouest"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "日",
+        "lecture": "にち",
+        "francais": [
+            "jour du mois",
+            "compteur pour les jours du mois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "日曜日",
+        "lecture": "にちようび",
+        "francais": [
+            "dimanche"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "日本語",
+        "lecture": "にほんご",
+        "francais": [
+            "langue japonaise"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "荷物",
+        "lecture": "にもつ",
+        "francais": [
+            "bagage",
+            "paquet"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "庭",
+        "lecture": "にわ",
+        "francais": [
+            "jardin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "人",
+        "lecture": "にん",
+        "francais": [
+            "compteur pour les personnes"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "脱ぐ",
+        "lecture": "ぬぐ",
+        "francais": [
+            "enlever (des habits)",
+            "se déshabiller"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "寝る",
+        "lecture": "ねる",
+        "francais": [
+            "se coucher",
+            "aller dormir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "年",
+        "lecture": "ねん",
+        "francais": [
+            "années",
+            "compteur pour les années"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "登る・上る・昇る",
+        "lecture": "のぼる",
+        "francais": [
+            "escalader",
+            "grimper",
+            "gravir",
+            "se lever (le soleil)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "飲み物",
+        "lecture": "のみもの",
+        "francais": [
+            "boisson"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "飲む",
+        "lecture": "のむ",
+        "francais": [
+            "boire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "乗る",
+        "lecture": "のる",
+        "francais": [
+            "monter (dans un véhicule)",
+            "prendre (un train)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "歯",
+        "lecture": "は",
+        "francais": [
+            "dent"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "灰皿",
+        "lecture": "はいざら",
+        "francais": [
+            "cendrier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "入る",
+        "lecture": "はいる",
+        "francais": [
+            "entrer",
+            "pénétrer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "葉書",
+        "lecture": "はがき",
+        "francais": [
+            "carte postale"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "穿く・履く",
+        "lecture": "はく",
+        "francais": [
+            "porter des vêtements en dessous de la taille"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "箱",
+        "lecture": "はこ",
+        "francais": [
+            "boite"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "箸",
+        "lecture": "はし",
+        "francais": [
+            "baguette"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "橋",
+        "lecture": "はし",
+        "francais": [
+            "pont"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "始まる",
+        "lecture": "はじまる",
+        "francais": [
+            "être commencé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "初め",
+        "lecture": "はじめ",
+        "francais": [
+            "début"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "始め",
+        "lecture": "はじめ",
+        "francais": [
+            "début",
+            "départ",
+            "origine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "初めて",
+        "lecture": "はじめて",
+        "francais": [
+            "pour la première fois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "始めまして",
+        "lecture": "はじめまして",
+        "francais": [
+            "heureux de faire votre connaissance"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "走る",
+        "lecture": "はしる",
+        "francais": [
+            "courir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "二十歳",
+        "lecture": "はたち",
+        "francais": [
+            "vingt ans (être âgé de)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "働く",
+        "lecture": "はたらく",
+        "francais": [
+            "travailler"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "八",
+        "lecture": "はち",
+        "francais": [
+            "huit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "二十日",
+        "lecture": "はつか",
+        "francais": [
+            "vingtième jour du mois",
+            "20 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "花",
+        "lecture": "はな",
+        "francais": [
+            "fleur"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "鼻",
+        "lecture": "はな",
+        "francais": [
+            "nez"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "話",
+        "lecture": "はなし",
+        "francais": [
+            "discours",
+            "conversation"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "話す",
+        "lecture": "はなす",
+        "francais": [
+            "parler"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "母",
+        "lecture": "はは",
+        "francais": [
+            "mère"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "早い",
+        "lecture": "はやい",
+        "francais": [
+            "rapide (temps)",
+            "diligent"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "速い",
+        "lecture": "はやい",
+        "francais": [
+            "rapide (vitesse)",
+            "véloce"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "春",
+        "lecture": "はる",
+        "francais": [
+            "printemps"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "張る",
+        "lecture": "はる",
+        "francais": [
+            "coller",
+            "fixer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "晴れ",
+        "lecture": "はれ",
+        "francais": [
+            "beau temps",
+            "temps clair"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "晴れる",
+        "lecture": "はれる",
+        "francais": [
+            "s'éclaircir",
+            "s'ensoleiller"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "半",
+        "lecture": "はん",
+        "francais": [
+            "et demie"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "晩",
+        "lecture": "ばん",
+        "francais": [
+            "soir",
+            "soirée"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "番号",
+        "lecture": "ばんごう",
+        "francais": [
+            "numéro"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "晩ご飯",
+        "lecture": "ばんごはん",
+        "francais": [
+            "dîner",
+            "repas du soir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "半分",
+        "lecture": "はんぶん",
+        "francais": [
+            "moitié"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "東",
+        "lecture": "ひがし",
+        "francais": [
+            "est"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "匹",
+        "lecture": "ひき",
+        "francais": [
+            "rouleau de tissu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "引く",
+        "lecture": "ひく",
+        "francais": [
+            "jouer d'un instrument à corde",
+            "dessiner (ligne)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "低い",
+        "lecture": "ひくい",
+        "francais": [
+            "bas",
+            "faible (température",
+            "rang",
+            "degré…)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "飛行機",
+        "lecture": "ひこうき",
+        "francais": [
+            "avion"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "左",
+        "lecture": "ひだり",
+        "francais": [
+            "gauche"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一つ",
+        "lecture": "ひとつ",
+        "francais": [
+            "un"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一月",
+        "lecture": "ひとつき",
+        "francais": [
+            "un mois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "一人",
+        "lecture": "ひとり",
+        "francais": [
+            "une personne"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "暇",
+        "lecture": "ひま",
+        "francais": [
+            "qui a du temps libre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "百",
+        "lecture": "ひゃく",
+        "francais": [
+            "cent"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "病院",
+        "lecture": "びょういん",
+        "francais": [
+            "hôpital"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "病気",
+        "lecture": "びょうき",
+        "francais": [
+            "malade"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "平仮名",
+        "lecture": "ひらがな",
+        "francais": [
+            "hiragana (un des syllabaires japonais)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "昼",
+        "lecture": "ひる",
+        "francais": [
+            "midi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "昼ご飯",
+        "lecture": "ひるごはん",
+        "francais": [
+            "repas de midi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "広い",
+        "lecture": "ひろい",
+        "francais": [
+            "large",
+            "vaste"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "封筒",
+        "lecture": "ふうとう",
+        "francais": [
+            "enveloppe"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "服",
+        "lecture": "ふく",
+        "francais": [
+            "vêtements"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "吹く",
+        "lecture": "ふく",
+        "francais": [
+            "souffler (vent)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "二つ",
+        "lecture": "ふたつ",
+        "francais": [
+            "deux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "豚肉",
+        "lecture": "ぶたにく",
+        "francais": [
+            "porc"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "二人",
+        "lecture": "ふたり",
+        "francais": [
+            "deux personnes"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "二日",
+        "lecture": "ふつか",
+        "francais": [
+            "second jour du mois",
+            "2 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "太い",
+        "lecture": "ふとい",
+        "francais": [
+            "gros",
+            "épais"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "冬",
+        "lecture": "ふゆ",
+        "francais": [
+            "hiver"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "降る",
+        "lecture": "ふる",
+        "francais": [
+            "tomber (neige",
+            "pluie",
+            "grêle...)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "古い",
+        "lecture": "ふるい",
+        "francais": [
+            "vieux",
+            "âgé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "分",
+        "lecture": "ふん",
+        "francais": [
+            "minute"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "文章",
+        "lecture": "ぶんしょう",
+        "francais": [
+            "phrase",
+            "style d'écriture",
+            "texte"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "下手",
+        "lecture": "へた",
+        "francais": [
+            "pas doué",
+            "mauvais"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "部屋",
+        "lecture": "へや",
+        "francais": [
+            "chambre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "辺",
+        "lecture": "へん",
+        "francais": [
+            "côté (d'un triangle par ex.)",
+            "les alentours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "勉強",
+        "lecture": "べんきょう",
+        "francais": [
+            "études",
+            "travail"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "勉強する",
+        "lecture": "べんきょうする",
+        "francais": [
+            "étudier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "便利",
+        "lecture": "べんり",
+        "francais": [
+            "pratique",
+            "utile"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "帽子",
+        "lecture": "ぼうし",
+        "francais": [
+            "chapeau"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "他",
+        "lecture": "ほか",
+        "francais": [
+            "divers",
+            "autre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "欲しい",
+        "lecture": "ほしい",
+        "francais": [
+            "désiré",
+            "voulu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "細い",
+        "lecture": "ほそい",
+        "francais": [
+            "fin",
+            "ténu"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "本",
+        "lecture": "ほん",
+        "francais": [
+            "livre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "本棚",
+        "lecture": "ほんだな",
+        "francais": [
+            "bibliothèque (rangement)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "本当",
+        "lecture": "ほんとう",
+        "francais": [
+            "vrai",
+            "véritable"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "本当に",
+        "lecture": "ほんとうに",
+        "francais": [
+            "vraiment",
+            "réellement"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "枚",
+        "lecture": "まい",
+        "francais": [
+            "compteur pour les objets plats comme des feuilles"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "毎朝",
+        "lecture": "まいあさ",
+        "francais": [
+            "tous les matins"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "毎週",
+        "lecture": "まいしゅう",
+        "francais": [
+            "toutes les semaines"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "毎月",
+        "lecture": "まいつき",
+        "francais": [
+            "tous les mois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "毎日",
+        "lecture": "まいにち",
+        "francais": [
+            "tous les jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "毎晩",
+        "lecture": "まいばん",
+        "francais": [
+            "tous les soirs"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "前",
+        "lecture": "まえ",
+        "francais": [
+            "devant",
+            "avant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "曲がる",
+        "lecture": "まがる",
+        "francais": [
+            "tourner",
+            "se courber",
+            "se plier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "不味い",
+        "lecture": "まずい",
+        "francais": [
+            "peu appétissant",
+            "sans goût"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "復",
+        "lecture": "また",
+        "francais": [
+            "encore"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "未だ",
+        "lecture": "まだ・いまだ",
+        "francais": [
+            "pas encore (+négatif)",
+            "encore (+positif)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "町・街",
+        "lecture": "まち",
+        "francais": [
+            "ville",
+            "quartier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "待つ",
+        "lecture": "まつ",
+        "francais": [
+            "attendre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "真っ直ぐ",
+        "lecture": "まっすぐ",
+        "francais": [
+            "droit devant",
+            "en face"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "窓",
+        "lecture": "まど",
+        "francais": [
+            "fenêtre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "丸い",
+        "lecture": "まるい",
+        "francais": [
+            "rond",
+            "circulaire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "円い",
+        "lecture": "まるい",
+        "francais": [
+            "rond",
+            "circulaire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "万",
+        "lecture": "まん",
+        "francais": [
+            "dix-mille"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "万年筆",
+        "lecture": "まんねんひつ",
+        "francais": [
+            "stylo-plume"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "磨く",
+        "lecture": "みがく",
+        "francais": [
+            "polir",
+            "nettoyer",
+            "faire briller"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "右",
+        "lecture": "みぎ",
+        "francais": [
+            "droite"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "短い",
+        "lecture": "みじかい",
+        "francais": [
+            "court"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "水",
+        "lecture": "みず",
+        "francais": [
+            "eau"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "見せる",
+        "lecture": "みせる",
+        "francais": [
+            "montrer",
+            "afficher",
+            "laisser montrer"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "道",
+        "lecture": "みち",
+        "francais": [
+            "chemin"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "三日",
+        "lecture": "みっか",
+        "francais": [
+            "troisième jour du mois",
+            "3 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "三つ",
+        "lecture": "みっつ",
+        "francais": [
+            "trois"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "皆さん",
+        "lecture": "みなさん",
+        "francais": [
+            "tout le monde"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "南",
+        "lecture": "みなみ",
+        "francais": [
+            "sud"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "耳",
+        "lecture": "みみ",
+        "francais": [
+            "oreille"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "見る・観る・視る",
+        "lecture": "みる",
+        "francais": [
+            "voir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "六日",
+        "lecture": "むいか",
+        "francais": [
+            "sixième jour du mois",
+            "6 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "向こう",
+        "lecture": "むこう",
+        "francais": [
+            "de l'autre côté"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "難しい",
+        "lecture": "むずかしい",
+        "francais": [
+            "difficile"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "六つ",
+        "lecture": "むっつ",
+        "francais": [
+            "six"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "目",
+        "lecture": "め",
+        "francais": [
+            "oeil"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "眼鏡",
+        "lecture": "めがね",
+        "francais": [
+            "lunette"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "木曜日",
+        "lecture": "もくようび",
+        "francais": [
+            "jeudi"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "勿論",
+        "lecture": "もちろん",
+        "francais": [
+            "bien sûr",
+            "évidemment"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "持つ",
+        "lecture": "もつ",
+        "francais": [
+            "tenir",
+            "porter",
+            "posséder"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "物",
+        "lecture": "もの",
+        "francais": [
+            "chose",
+            "objet"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "門",
+        "lecture": "もん",
+        "francais": [
+            "porte"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "問題",
+        "lecture": "もんだい",
+        "francais": [
+            "problème",
+            "sujet à traiter",
+            "question"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "八百屋",
+        "lecture": "やおや",
+        "francais": [
+            "maraîcher",
+            "marchand de fruits et légumes"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "野菜",
+        "lecture": "やさい",
+        "francais": [
+            "légume"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "優しい",
+        "lecture": "やさしい",
+        "francais": [
+            "facile",
+            "simple",
+            "gentil"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "易しい",
+        "lecture": "やさしい",
+        "francais": [
+            "facile",
+            "simple"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "安い",
+        "lecture": "やすい",
+        "francais": [
+            "peu cher",
+            "bon marché",
+            "calme",
+            "paisible"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "休み",
+        "lecture": "やすみ",
+        "francais": [
+            "vacances",
+            "congé",
+            "repos"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "休む",
+        "lecture": "やすむ",
+        "francais": [
+            "se reposer",
+            "être absent",
+            "prendre un congé"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "八つ",
+        "lecture": "やっつ",
+        "francais": [
+            "huit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "山",
+        "lecture": "やま",
+        "francais": [
+            "montagne",
+            "mont"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "遣る",
+        "lecture": "やる",
+        "francais": [
+            "faire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "夕方",
+        "lecture": "ゆうがた",
+        "francais": [
+            "soir",
+            "soirée"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "郵便局",
+        "lecture": "ゆうびんきょく",
+        "francais": [
+            "bureau de poste"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "有名",
+        "lecture": "ゆうめい",
+        "francais": [
+            "célèbre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "雪",
+        "lecture": "ゆき",
+        "francais": [
+            "neige"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "八日",
+        "lecture": "ようか",
+        "francais": [
+            "huitième jour du mois",
+            "8 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "洋服",
+        "lecture": "ようふく",
+        "francais": [
+            "vêtements occidentaux"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "好く",
+        "lecture": "よく",
+        "francais": [
+            "bien",
+            "adroitement"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "克く",
+        "lecture": "よく",
+        "francais": [
+            "souvent"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "横",
+        "lecture": "よこ",
+        "francais": [
+            "côté (d'un boîte",
+            "d'un batîment...)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "四日",
+        "lecture": "よっか",
+        "francais": [
+            "quatrième jour du mois",
+            "4 jours"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "四つ",
+        "lecture": "よっつ",
+        "francais": [
+            "quatre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "呼ぶ",
+        "lecture": "よぶ",
+        "francais": [
+            "appeler"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "読む",
+        "lecture": "よむ",
+        "francais": [
+            "lire"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "夜",
+        "lecture": "よる・よ",
+        "francais": [
+            "nuit"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "来月",
+        "lecture": "らいげつ",
+        "francais": [
+            "mois prochain"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "来週",
+        "lecture": "らいしゅう",
+        "francais": [
+            "semaine prochaine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "来年",
+        "lecture": "らいねん",
+        "francais": [
+            "année prochaine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "立派",
+        "lecture": "りっぱ",
+        "francais": [
+            "magnifique",
+            "splendide",
+            "impressionnant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "留学生",
+        "lecture": "りゅうがくせい",
+        "francais": [
+            "étudiant venant de l'étranger"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "両親",
+        "lecture": "りょうしん",
+        "francais": [
+            "parents (père et mère)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "料理",
+        "lecture": "りょうり",
+        "francais": [
+            "plat",
+            "cuisine"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "旅行",
+        "lecture": "りょこう",
+        "francais": [
+            "voyage"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "旅行する",
+        "lecture": "りょこうする",
+        "francais": [
+            "voyager"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "零",
+        "lecture": "れい",
+        "francais": [
+            "zéro"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "冷蔵庫",
+        "lecture": "れいぞうこ",
+        "francais": [
+            "réfrigérateur"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "練習",
+        "lecture": "れんしゅう",
+        "francais": [
+            "exercice"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "練習する",
+        "lecture": "れんしゅうする",
+        "francais": [
+            "faire des exercices",
+            "s'entraîner"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "六",
+        "lecture": "ろく",
+        "francais": [
+            "six"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "若い",
+        "lecture": "わかい",
+        "francais": [
+            "jeune"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "分かる",
+        "lecture": "わかる",
+        "francais": [
+            "comprendre",
+            "être au courant",
+            "connaitre (une langue)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "忘れる",
+        "lecture": "わすれる",
+        "francais": [
+            "oublier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "私",
+        "lecture": "わたくし",
+        "francais": [
+            "je",
+            "mon",
+            "moi (formel)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "渡す",
+        "lecture": "わたす",
+        "francais": [
+            "remettre",
+            "livrer",
+            "transmettre"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "渡る",
+        "lecture": "わたる",
+        "francais": [
+            "traverser"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "悪い",
+        "lecture": "わるい",
+        "francais": [
+            "mauvais",
+            "méprisable"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "bien,",
+        "lecture": "あの",
+        "francais": [
+            "donc..."
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "oui,",
+        "lecture": "ええ",
+        "francais": [
+            "en effet",
+            "c'est cela"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "appareil",
+        "lecture": "カメラ",
+        "francais": [
+            "photo"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "manteau,",
+        "lecture": "コート",
+        "francais": [
+            "veste",
+            "court (de tennis",
+            "de basket…)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "de",
+        "lecture": "こちらこそ",
+        "francais": [
+            "même"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "verre",
+        "lecture": "コップ",
+        "francais": [
+            "(contenu)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "vers",
+        "lecture": "ころ・ごろ",
+        "francais": [
+            "(pour l'heure)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "cette",
+        "lecture": "こんな",
+        "francais": [
+            "sorte de"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "au",
+        "lecture": "さよなら",
+        "francais": [
+            "revoir"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "suffixe",
+        "lecture": "さん",
+        "francais": [
+            "pour les noms (Mme",
+            "Mr)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "chemise,",
+        "lecture": "シャツ",
+        "francais": [
+            "chemisier"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "bande",
+        "lecture": "テープ",
+        "francais": [
+            "magnétique",
+            "cassette audio"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "test,",
+        "lecture": "テスト",
+        "francais": [
+            "essai"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "donc,",
+        "lecture": "では",
+        "francais": [
+            "alors",
+            "et bien"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "centre",
+        "lecture": "デパート",
+        "francais": [
+            "commercial"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "mais,",
+        "lecture": "でも",
+        "francais": [
+            "cependant"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "si,",
+        "lecture": "と",
+        "francais": [
+            "quand",
+            "et",
+            "avec"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "porte",
+        "lecture": "ドア",
+        "francais": [
+            "(style occidental)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "s'il",
+        "lecture": "どうぞ",
+        "francais": [
+            "vous plaît"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "quel",
+        "lecture": "どんな",
+        "francais": [
+            "genre ?"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "calepin,",
+        "lecture": "ノート",
+        "francais": [
+            "cahier",
+            "note"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "à",
+        "lecture": "また",
+        "francais": [
+            "plus tard"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "match,",
+        "lecture": "マッチ",
+        "francais": [
+            "allumette"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "encore,",
+        "lecture": "もう",
+        "francais": [
+            "plus",
+            "déjà"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "hallo",
+        "lecture": "もしもし",
+        "francais": [
+            "(au téléphone)"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "lentement,",
+        "lecture": "ゆっくり",
+        "francais": [
+            "tranquillement"
+        ],
+        "niveau": "N5"
+    },
+    {
+        "kanji": "disque",
+        "lecture": "レコード",
+        "francais": [
+            "(de musique)",
+            "record"
+        ],
+        "niveau": "N5"
+    }
+]
