@@ -16,8 +16,32 @@ def charger_users():
         return json.load(f)
 
 def charger_mots():
+
     if not os.path.exists(FICHIER_BDD):
         return []
+
+    with open(
+        FICHIER_BDD,
+        "r",
+        encoding="utf-8"
+    ) as f:
+
+        return json.load(f)
+
+def sauvegarder_mots(mots):
+
+    with open(
+        FICHIER_BDD,
+        "w",
+        encoding="utf-8"
+    ) as f:
+
+        json.dump(
+            mots,
+            f,
+            ensure_ascii=False,
+            indent=4
+        )
 
     with open(FICHIER_BDD, "r", encoding="utf-8") as f:
         return json.load(f)
@@ -111,8 +135,27 @@ button{
 <h1>🇯🇵 Kanji Database</h1>
 
 <div class="menu">
-<a href="/" class="btn">📚 Dictionnaire</a>
-<a href="/quiz" class="btn">🧠 Quiz</a>
+
+<a href="/" class="btn">
+📚 Dictionnaire
+</a>
+
+<a href="/quiz" class="btn">
+🧠 Quiz
+</a>
+
+<a href="/add" class="btn">
+➕ Ajouter
+</a>
+
+<a href="/login" class="btn">
+🔑 Connexion
+</a>
+
+<a href="/logout" class="btn">
+🚪 Déconnexion
+</a>
+
 </div>
 
 {{ contenu|safe }}
@@ -123,6 +166,8 @@ button{
 
 @app.route("/")
 def accueil():
+
+    user = session.get("user", "Invité")
 
     mots = charger_mots()
 
@@ -151,36 +196,42 @@ def accueil():
 
     contenu = f"""
 
+    <div class="card">
+        <b>Connecté :</b> {user}
+    </div>
+
     <form>
 
-    <input
-        type="text"
-        name="recherche"
-        placeholder="Recherche..."
-        value="{recherche}"
-    >
+        <input
+            type="text"
+            name="recherche"
+            placeholder="Recherche..."
+            value="{recherche}"
+        >
 
-    <select name="niveau">
-        <option value="ALL">Tous</option>
-        <option value="N5">N5</option>
-        <option value="N4">N4</option>
-        <option value="N3">N3</option>
-        <option value="N2">N2</option>
-        <option value="N1">N1</option>
-    </select>
+        <select name="niveau">
+            <option value="ALL">Tous</option>
+            <option value="N5">N5</option>
+            <option value="N4">N4</option>
+            <option value="N3">N3</option>
+            <option value="N2">N2</option>
+            <option value="N1">N1</option>
+        </select>
 
-    <button type="submit">
-        Rechercher
-    </button>
+        <button type="submit">
+            Rechercher
+        </button>
 
     </form>
 
     <h3>{len(resultat)} résultat(s)</h3>
+
     """
 
     for mot in resultat[:100]:
 
         contenu += f"""
+
         <div class="card">
 
             <div class="kanji">
@@ -200,6 +251,7 @@ def accueil():
             </b>
 
         </div>
+
         """
 
     return render_template_string(
@@ -317,6 +369,56 @@ def logout():
     session.clear()
 
     return redirect("/")
+@app.route("/add", methods=["GET", "POST"])
+def add_word():
+
+    if request.method == "POST":
+
+        mots = charger_mots()
+
+        mots.append({
+
+            "kanji": request.form.get("kanji"),
+
+            "lecture": request.form.get("lecture"),
+
+            "francais": [
+                request.form.get("francais")
+            ],
+
+            "niveau": request.form.get("niveau")
+
+        })
+
+        sauvegarder_mots(mots)
+
+        return redirect("/")
+
+    return """
+
+    <h1>Ajouter un mot</h1>
+
+    <form method="post">
+
+        Kanji<br>
+        <input name="kanji"><br><br>
+
+        Lecture<br>
+        <input name="lecture"><br><br>
+
+        Français<br>
+        <input name="francais"><br><br>
+
+        Niveau<br>
+        <input name="niveau" value="N5"><br><br>
+
+        <button type="submit">
+            Ajouter
+        </button>
+
+    </form>
+
+    """
 if __name__ == "__main__":
     print("Flask démarré ✅")
     app.run(host="0.0.0.0", port=5000, debug=True)
