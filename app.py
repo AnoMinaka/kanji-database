@@ -187,6 +187,66 @@ button{
 </html>
 """
 
+
+BASE_STYLE = """
+
+<style>
+
+body{
+    background:#F7F1E8;
+    font-family:Arial,sans-serif;
+    padding:20px;
+}
+
+.page-card{
+    max-width:700px;
+    margin:auto;
+    background:#FFFDF8;
+    padding:25px;
+    border-radius:25px;
+    border:1px solid #E8DCC6;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1{
+    text-align:center;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:1px solid #ddd;
+    margin-bottom:10px;
+}
+
+.main-btn{
+    background:#B39DDB;
+    color:white;
+    border:none;
+    border-radius:16px;
+    padding:15px;
+    width:100%;
+    font-weight:bold;
+}
+
+.delete-btn{
+    background:#F6C1D1;
+    color:#5A3D46;
+    border:none;
+    border-radius:16px;
+    padding:15px;
+    width:100%;
+    font-weight:bold;
+}
+
+</style>
+
+"""
+
+
+
+
 @app.route("/")
 def accueil():
 
@@ -339,6 +399,7 @@ def quiz():
         contenu=contenu
     )
 
+
 @app.route("/login", methods=["GET", "POST"])
 def login():
 
@@ -363,37 +424,53 @@ def login():
 
         return "Nom d'utilisateur ou mot de passe incorrect"
 
-    return """
+    return f"""
 
-    <h1>Connexion</h1>
+{BASE_STYLE}
 
-    <form method="post">
+<div class="page-card">
 
-        <p>Nom d'utilisateur</p>
+<h1>🔑 Connexion</h1>
 
-        <input
-            name="username"
-            required
-        >
+<form method="post">
 
-        <p>Mot de passe</p>
+    <p>Nom d'utilisateur</p>
 
-        <input
-            name="password"
-            type="password"
-            required
-        >
+    <input
+        name="username"
+        required
+    >
 
-        <br><br>
+    <p>Mot de passe</p>
 
-        <button type="submit">
-            Se connecter
-        </button>
+    <input
+        name="password"
+        type="password"
+        required
+    >
 
-    </form>
+    <button
+        class="main-btn"
+        type="submit"
+    >
+        Se connecter
+    </button>
 
-    """
+</form>
 
+<br>
+
+<a href="/">
+
+    <button class="main-btn">
+        ← Retour
+    </button>
+
+</a>
+
+</div>
+
+"""
 
 @app.route("/logout")
 def logout():
@@ -409,48 +486,65 @@ def add_word():
         mots = charger_mots()
 
         mots.append({
-
             "kanji": request.form.get("kanji"),
-
             "lecture": request.form.get("lecture"),
-
             "francais": [
                 request.form.get("francais")
             ],
-
             "niveau": request.form.get("niveau")
-
         })
 
         sauvegarder_mots(mots)
 
         return redirect("/")
 
-    return """
+    return f"""
 
-    <h1>Ajouter un mot</h1>
+{BASE_STYLE}
 
-    <form method="post">
+<div class="page-card">
 
-        Kanji<br>
-        <input name="kanji"><br><br>
+<h1>➕ Ajouter un mot</h1>
 
-        Lecture<br>
-        <input name="lecture"><br><br>
+<form method="post">
 
-        Français<br>
-        <input name="francais"><br><br>
+    <p>Kanji</p>
+    <input name="kanji" required>
 
-        Niveau<br>
-        <input name="niveau" value="N5"><br><br>
+    <p>Lecture</p>
+    <input name="lecture" required>
 
-        <button type="submit">
-            Ajouter
-        </button>
+    <p>Français</p>
+    <input name="francais" required>
 
-    </form>
+    <p>Niveau JLPT</p>
 
-    """
+    <select name="niveau">
+        <option value="N5">N5</option>
+        <option value="N4">N4</option>
+        <option value="N3">N3</option>
+        <option value="N2">N2</option>
+        <option value="N1">N1</option>
+    </select>
+
+    <button class="main-btn" type="submit">
+        ✅ Ajouter le mot
+    </button>
+
+</form>
+
+<br>
+
+<a href="/">
+    <button class="main-btn" type="button">
+        ← Retour
+    </button>
+</a>
+
+</div>
+
+"""
+
 
 @app.route("/delete/<kanji>", methods=["GET", "POST"])
 def delete_word(kanji):
