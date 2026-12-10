@@ -1,11 +1,19 @@
-from flask import Flask, request, render_template_string
+from flask import Flask, request, render_template_string, redirect, session
 import json
 import random
 import os
 
 app = Flask(__name__)
+app.secret_key = "kanji_database_secret_2026"
 
 FICHIER_BDD = "mots.json"
+def charger_users():
+
+    if not os.path.exists("users.json"):
+        return []
+
+    with open("users.json", "r", encoding="utf-8") as f:
+        return json.load(f)
 
 def charger_mots():
     if not os.path.exists(FICHIER_BDD):
@@ -247,7 +255,68 @@ def quiz():
         contenu=contenu
     )
 
+@app.route("/login", methods=["GET", "POST"])
+def login():
 
+    if request.method == "POST":
+
+        username = request.form.get("username")
+        password = request.form.get("password")
+
+        users = charger_users()
+
+        for user in users:
+
+            if (
+                user["username"] == username
+                and user["password"] == password
+            ):
+
+                session["user"] = username
+                session["role"] = user["role"]
+
+                return redirect("/")
+
+        return "Nom d'utilisateur ou mot de passe incorrect"
+
+    return """
+
+    <h1>Connexion</h1>
+
+    <form method="post">
+
+        <p>Nom d'utilisateur</p>
+
+        <input
+            name="username"
+            required
+        >
+
+        <p>Mot de passe</p>
+
+        <input
+            name="password"
+            type="password"
+            required
+        >
+
+        <br><br>
+
+        <button type="submit">
+            Se connecter
+        </button>
+
+    </form>
+
+    """
+
+
+@app.route("/logout")
+def logout():
+
+    session.clear()
+
+    return redirect("/")
 if __name__ == "__main__":
     print("Flask démarré ✅")
     app.run(host="0.0.0.0", port=5000, debug=True)
