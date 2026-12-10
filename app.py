@@ -61,7 +61,7 @@ body{
     margin:0;
     padding:20px;
     font-family:Arial,sans-serif;
-    background:#f5f5f5;
+    background:#F7F1E8;
 }
 
 h1{
@@ -79,19 +79,29 @@ a{
     flex-wrap:wrap;
 }
 
+
+
 .btn{
     padding:10px 15px;
-    background:#0078d7;
+    background:#B39DDB;
     color:white;
-    border-radius:8px;
+    border-radius:16px;
+    transition:0.2s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    opacity:0.95;
 }
 
 .card{
-    background:white;
+    background:#FFFDF8;
     margin:10px 0;
     padding:15px;
-    border-radius:10px;
-    box-shadow:0 0 5px rgba(0,0,0,0.1);
+    border-radius:16px;
+    border:1px solid #E8DCC6;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
 }
 
 .kanji{
@@ -107,14 +117,27 @@ input,select{
     border:1px solid #ccc;
 }
 
+
 button{
     width:100%;
     padding:10px;
     border:none;
-    background:#0078d7;
+    background:#B39DDB;
     color:white;
-    border-radius:8px;
+    border-radius:16px;
     cursor:pointer;
+    transition:0.2s;
+}
+
+
+.delete-btn{
+    background:#F6C1D1;
+    color:#5a3d46;
+    font-weight:bold;
+}
+
+.delete-btn:hover{
+    background:#FFD9E8;
 }
 
 .quiz{
@@ -230,29 +253,38 @@ def accueil():
 
     for mot in resultat[:100]:
 
-        contenu += f"""
+       contenu += f"""
+<div class="card">
 
-        <div class="card">
+    <div class="kanji">
+        {mot.get('kanji','')}
+    </div>
 
-            <div class="kanji">
-                {mot.get('kanji','')}
-            </div>
+    <p>
+        {mot.get('lecture','')}
+    </p>
 
-            <p>
-                {mot.get('lecture','')}
-            </p>
+    <p>
+        {', '.join(mot.get('francais',[]))}
+    </p>
 
-            <p>
-                {', '.join(mot.get('francais',[]))}
-            </p>
+    <b>
+        {mot.get('niveau','')}
+    </b>
 
-            <b>
-                {mot.get('niveau','')}
-            </b>
+    <br><br>
 
-        </div>
+ <a href="/delete/{mot.get('kanji','')}">
 
-        """
+    <button class="delete-btn">
+        🗑 Supprimer
+    </button>
+
+</a>
+
+
+</div>
+"""
 
     return render_template_string(
         HTML,
@@ -419,6 +451,162 @@ def add_word():
     </form>
 
     """
+
+@app.route("/delete/<kanji>", methods=["GET", "POST"])
+def delete_word(kanji):
+
+    mot_a_supprimer = None
+
+    for mot in charger_mots():
+        if mot.get("kanji") == kanji:
+            mot_a_supprimer = mot
+            break
+
+    if mot_a_supprimer is None:
+        return "Mot introuvable"
+
+    if request.method == "POST":
+
+        if request.form.get("confirm") == "yes":
+
+            mots = charger_mots()
+
+            mots = [
+                mot
+                for mot in mots
+                if mot.get("kanji") != kanji
+            ]
+
+            sauvegarder_mots(mots)
+
+            return redirect("/")
+
+    return f"""
+
+<style>
+
+body{{
+    background:#F7F1E8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    font-family:Arial,sans-serif;
+}}
+
+.confirm-card{{
+    background:#FFFDF8;
+    width:650px;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    border:1px solid #E8DCC6;
+}}
+
+.warning{{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:20px;
+}}
+
+.kanji{{
+    font-size:60px;
+    text-align:center;
+    font-weight:bold;
+}}
+
+.lecture{{
+    text-align:center;
+    font-size:24px;
+    color:#777;
+}}
+
+.traduction{{
+    text-align:center;
+    font-size:24px;
+    margin-top:10px;
+}}
+
+.delete-btn{{
+    background:#F6C1D1;
+    color:#5A3D46;
+    border:none;
+    border-radius:16px;
+    padding:15px;
+    width:100%;
+    font-size:18px;
+    font-weight:bold;
+}}
+
+.back-btn{{
+    background:#B39DDB;
+    color:white;
+    border:none;
+    border-radius:16px;
+    padding:15px;
+    width:100%;
+    font-size:18px;
+    margin-top:10px;
+}}
+
+</style>
+
+<div class="confirm-card">
+
+    <div class="warning">
+        ⚠️ Suppression
+    </div>
+
+    <div class="kanji">
+        {mot_a_supprimer.get("kanji","")}
+    </div>
+
+    <div class="lecture">
+        {mot_a_supprimer.get("lecture","")}
+    </div>
+
+    <div class="traduction">
+        {", ".join(mot_a_supprimer.get("francais",[]))}
+    </div>
+
+    <p style="text-align:center;margin-top:30px;">
+        Cette action est irréversible.
+    </p>
+
+    <form method="post">
+
+        <p>
+            <input
+                type="checkbox"
+                name="confirm"
+                value="yes"
+            >
+            Je comprends que cette suppression est définitive.
+        </p>
+
+        <button
+            class="delete-btn"
+            type="submit"
+        >
+            🗑 Supprimer définitivement
+        </button>
+
+    </form>
+
+    <a href="/">
+
+        <button class="back-btn">
+            ← Retour au dictionnaire
+        </button>
+
+    </a>
+
+</div>
+
+"""
+
+
 if __name__ == "__main__":
     print("Flask démarré ✅")
     app.run(host="0.0.0.0", port=5000, debug=True)
+
